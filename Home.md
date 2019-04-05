@@ -5,7 +5,7 @@ VPS Player is an audio player that allows to independantly adjust pitch and spee
 ## License
 
 VPS Player is licensed under GPL version 3.0.
-See COPYING in the same directory or [http://www.gnu.org/licenses/gpl.html](http://www.gnu.org/licenses/gpl.html)
+See COPYING in the main source directory or [http://www.gnu.org/licenses/gpl.html](http://www.gnu.org/licenses/gpl.html)
 
 ## Requirements
 
