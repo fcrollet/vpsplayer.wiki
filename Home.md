@@ -12,14 +12,14 @@ See COPYING in the main source directory or [http://www.gnu.org/licenses/gpl.htm
 
 ## Requirements
 
-* **Qt5** (version 5.8 or above; *core*, *gui*/*widgets* and *multimedia* modules): [https://www.qt.io](https://www.qt.io)
-* **Rubberband** library (version 1.7 or above): [https://www.breakfastquay.com/rubberband/](https://www.breakfastquay.com/rubberband/)
+* **Qt6** (version 6.2 or above; *core*, *gui*/*widgets* and *multimedia* modules): [https://www.qt.io](https://www.qt.io)
+* **Rubber Band** library (version 3.0 or above): [https://www.breakfastquay.com/rubberband/](https://www.breakfastquay.com/rubberband/)
 
 To build from source:
 
-* a **C++14 compiler** (for instance GCC 5 or newer)
+* a **C++17 compiler** (for instance GCC 9 or newer)
 * [**pkg-config**](https://www.freedesktop.org/wiki/Software/pkg-config/) or [**pkgconf**](http://pkgconf.org/)
-* **qmake** (part of Qt5)
+* **qmake** (part of Qt6)
 
 ## How to install
 
